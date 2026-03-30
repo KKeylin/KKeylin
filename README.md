@@ -1,16 +1,14 @@
-## Hi there 👋
+# Kostiantyn Keilin — Senior Front-End Engineer
 
-<!--
-**KKeylin/KKeylin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+React specialist with 15+ years of experience building scalable 
+web applications in fintech and enterprise.
 
-Here are some ideas to get you started:
+**Core stack:**  
+React · TypeScript · Redux · MUI · AG-Grid · Module Federation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Recent focus:**  
+Microfrontend architecture, data-heavy UI, performance optimization
+
+📍 Toronto, Ontario, Canada  
+📧 keilinkostiantyn@gmail.com  
+💼 [LinkedIn](https://www.linkedin.com/in/konstantin-keylin/)
