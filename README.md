@@ -12,3 +12,4 @@ Microfrontend architecture, data-heavy UI, performance optimization
 📍 Toronto, Ontario, Canada  
 📧 keilinkostiantyn@gmail.com  
 💼 [LinkedIn](https://www.linkedin.com/in/konstantin-keylin/)
+✍️ [Medium](https://medium.com/@konstantinkeylin)
